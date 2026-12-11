@@ -1,0 +1,7 @@
+method,description,macroF1_outer_folds,macroF1_GSE35069_selection,macroF1_GSE184269_reserved,error_pp_outer_folds,error_pp_GSE35069_selection,error_pp_GSE184269_reserved
+ED,supervised encoder-decoder,0.578,0.803,0.797,43.31,30.63,23.47
+BRM,Bayesian read mixture (beta-binomial EM),0.569,0.842,0.908,44.61,33.30,15.30
+SM-NNLS,stable-marker non-negative least squares,0.569,0.821,0.907,44.76,32.21,12.85
+bVAE,bulk variational autoencoder,0.591,0.824,0.886,41.45,32.76,15.33
+4-MID,four-way midpoint blend,0.595,0.847,0.908,42.10,30.58,15.87
+EB50,50:50 average of ED and BRM,0.591,0.849,0.899,42.58,30.42,18.02

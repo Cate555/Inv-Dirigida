@@ -1,0 +1,8 @@
+contrast,cell_type,difference_pp,ci95_low,ci95_high,p_raw,p_bonferroni_m17
+leukemia vs control (peripheral blood; 3 vs 7),Monocytes,13.56,6.84,20.29,0.00164,0.0279
+ALL vs control (6 vs 7),Naive B cells,19.13,6.93,31.33,0.00542,0.0921
+ALL vs control (6 vs 7),Memory B cells,4.10,0.97,7.22,0.01481,0.2518
+ALL vs control (6 vs 7),Lymphoid progenitors,5.87,0.17,11.57,0.04444,0.7555
+ALL vs control (6 vs 7),Memory CD4 T cells,-12.60,-22.38,-2.81,0.01625,0.2762
+ALL vs control (6 vs 7),Memory CD8 T cells,-5.19,-9.20,-1.18,0.01575,0.2677
+ALL vs control (6 vs 7),Monocytes,4.60,-2.68,11.87,0.19170,1.0000
