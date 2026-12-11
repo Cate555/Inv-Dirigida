@@ -1,0 +1,2 @@
+metrica,EB50,bVAE,diferencia,ic95_inf,ic95_sup,excluye_0,p_bootstrap
+macro_f1,89.9,88.55,1.35,0.27,2.44,True,0.0178

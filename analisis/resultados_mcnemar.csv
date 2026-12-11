@@ -1,0 +1,5 @@
+comparacion,n,b_EB50_acierta_bVAE_falla,c_bVAE_acierta_EB50_falla,chi2_cc,p_chi2,p_exacta,en_familia_informe,p_bonferroni_m5
+todas las decisiones (acierto),9792,176,258,15.12,0.00010102184024707108,9.667104280577132e-05,False,
+tipos presentes (sensibilidad),1412,94,32,29.53,5.50082835820735e-08,2.9101932735465526e-08,True,1.4550966367732763e-07
+tipos ausentes (especificidad),8380,82,226,66.39,3.6943845215325626e-16,9.985061862140571e-17,True,4.992530931070286e-16
+lista completa por mezcla,576,51,81,6.37,0.011598634449035238,0.011314622514903724,True,0.05657311257451862

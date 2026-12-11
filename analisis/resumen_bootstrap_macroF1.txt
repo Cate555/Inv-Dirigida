@@ -1,0 +1,6 @@
+Macro F1 en GSE184269 (576 mezclas, 5 tipos con positivos)
+  EB50 = 89.90 %   bVAE = 88.55 %   (coinciden con lo reportado: 89,9 y 88,6)
+Bootstrap por mezcla (B = 10000, semilla 2026): diferencia EB50 - bVAE
+  dif = +1.35 pp   IC 95 % percentil [+0.27; +2.44]   excluye 0
+  p bootstrap bilateral aprox. = 0.018
+Nota: p nominal; las 576 mezclas comparten 6 donantes.

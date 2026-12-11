@@ -1,0 +1,5 @@
+metrica,diferencia,ic95_inf,ic95_sup,excluye_0
+precision,-7.48,-9.46,-5.53,True
+sensibilidad,4.39,2.8,5.98,True
+especificidad,-1.72,-2.12,-1.32,True
+error_pp,2.69,2.06,3.33,True

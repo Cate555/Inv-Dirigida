@@ -1,0 +1,21 @@
+Decisiones por metodo: 576 mezclas x 17 tipos = 9792
+EB50: VP=1228 FP=326 FN=184 VN=8054
+  precision       79.0 %  IC95 Wilson [76.9; 81.0]  (1228/1554)
+  sensibilidad    87.0 %  IC95 Wilson [85.1; 88.6]  (1228/1412)
+  especificidad   96.1 %  IC95 Wilson [95.7; 96.5]  (8054/8380)
+  F1 agrupado 82.8 %, macro F1 89.9 % (sobre 5 tipos con positivos), error medio 18.02 pp
+bVAE: VP=1166 FP=182 FN=246 VN=8198
+  precision       86.5 %  IC95 Wilson [84.6; 88.2]  (1166/1348)
+  sensibilidad    82.6 %  IC95 Wilson [80.5; 84.5]  (1166/1412)
+  especificidad   97.8 %  IC95 Wilson [97.5; 98.1]  (8198/8380)
+  F1 agrupado 84.5 %, macro F1 88.6 % (sobre 5 tipos con positivos), error medio 15.33 pp
+Verificacion: todas las metricas coinciden con el informe.
+
+Aplicacion clinica (EB50): Bonferroni con m=17 (umbral p < 0.0029)
+  leukemia vs control (peripheral blood; 3 vs 7) Monocitos                d=+13.56 p=0.00164 p_bonf=0.0279 SOBREVIVE
+  ALL vs control (6 vs 7)                        Linfocitos B virgenes    d=+19.13 p=0.00542 p_bonf=0.0921 -
+  ALL vs control (6 vs 7)                        Linfocitos B de memoria  d= +4.10 p=0.01481 p_bonf=0.2518 -
+  ALL vs control (6 vs 7)                        Progenitores linfoides   d= +5.87 p=0.04444 p_bonf=0.7555 -
+  ALL vs control (6 vs 7)                        T CD4 de memoria         d=-12.60 p=0.01625 p_bonf=0.2762 -
+  ALL vs control (6 vs 7)                        T CD8 de memoria         d= -5.19 p=0.01575 p_bonf=0.2677 -
+  ALL vs control (6 vs 7)                        Monocitos                d= +4.60 p=0.19170 p_bonf=1.0000 -
