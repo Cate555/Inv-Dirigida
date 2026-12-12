@@ -3,7 +3,6 @@
 Datos y código de análisis del proyecto de Investigación Dirigida *Estimating Cell-Type Composition from Methylomes Obtained by Low-Pass Whole-Genome Nanopore Sequencing* (Vinka Azócar Drápela y Carlos Farkas; Doctorado en Inteligencia Artificial, UCSC, 2026). El trabajo forma parte del proyecto OncoTracer (LICB, UCSC).
 
 - Pipeline OncoTracer: https://github.com/cfarkas/oncotracer
-- Página de benchmarks en la documentación de OncoTracer: https://cfarkas.github.io/oncotracer/benchmarks/models/
 
 ```
 Referencias GEO (247 perfiles, 9 series) → 9.496 regiones marcadoras → mezclas sintéticas
@@ -19,7 +18,7 @@ Referencias GEO (247 perfiles, 9 series) → 9.496 regiones marcadoras → mezcl
 |---|---|
 | `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv` | Datos principales: 9.792 filas = 576 mezclas sintéticas × 17 tipos celulares sanguíneos, construidas con los seis donantes reservados de GEO GSE184269. Contiene las fracciones conocidas y estimadas y las llamadas de presencia (umbral de 5 %) de EB50 y bVAE. |
 | `OncoTracer_benchmark.ipynb` | Código que lee los datos principales, reconstruye las matrices de confusión y la tabla de resultados de la presentación y calcula los intervalos de Wilson, las pruebas de McNemar, el bootstrap por mezcla y la t pareada. |
-| `data/method_comparison_supp_fig3.csv` | Macro F1 y error medio de fracción de seis métodos (ED, BRM, SM-NNLS, bVAE, 4-MID, EB50) en los tres conjuntos de evaluación. |
+| `data/method_comparison.csv` | Macro F1 y error medio de fracción de seis métodos (ED, BRM, SM-NNLS, bVAE, 4-MID, EB50) en los tres conjuntos de evaluación. |
 | `data/cohort_depth_summary.csv` | Profundidad autosómica por plataforma en la cohorte OncoTracer (64 bibliotecas, 27 de ellas Nanopore). |
 | `data/clinical_contrasts_EB50.csv` | Contrastes por donante de las fracciones de EB50 en las muestras clínicas (t de Student), con p sin ajustar y ajustados por Bonferroni (*m* = 17). |
 | `analisis/mcnemar.py` | Pruebas de McNemar exactas, bootstrap por mezcla (B = 10.000, semilla 2026) para precisión, sensibilidad, especificidad y error, t pareada y Wilcoxon sobre el error por mezcla, y corrección de Bonferroni para las cinco preguntas pareadas del informe (*m* = 5, umbral 0,01). |
@@ -28,13 +27,14 @@ Referencias GEO (247 perfiles, 9 series) → 9.496 regiones marcadoras → mezcl
 | `analisis/figures_en.py` | Figuras 1 y 2 del informe, en inglés (`figs/fig_depth`, `figs/fig_confusion`). |
 | `analisis/resultados_*.csv`, `analisis/resumen_*.txt` | Salidas de los scripts. |
 | `figs/` | Figuras en PDF y PNG.
+| `models/` | Código de los modelos (ED, BRM, EB50, bVAE y SM-NNLS) y pesos entrenados para volver a generar las predicciones de GSE184269 (ver `models/README.md`). |
 
 ## De dónde sale cada resultado del informe
 
 | Resultado del informe | Archivo que lo produce |
 |---|---|
 | Fig. 1, profundidad de secuenciación | `analisis/figures_en.py` ← `data/cohort_depth_summary.csv` |
-| Tabla II, cinco métodos en tres conjuntos | `data/method_comparison_supp_fig3.csv` |
+| Tabla II, cinco métodos en tres conjuntos | `data/method_comparison.csv` |
 | Tabla III, métricas e IC de Wilson | `analisis/metricas.py` → `resumen_estadistico.txt` |
 | Tabla III, diferencias por bootstrap | `analisis/mcnemar.py` y `analisis/bootstrap_macroF1.py` |
 | Fig. 2, matrices de confusión | `analisis/figures_en.py` ← datos principales |
@@ -47,10 +47,10 @@ Todos los valores de este repositorio fueron generados por el proyecto OncoTrace
 
 **Calculados en este repositorio.** Todas las estadísticas de la evaluación en donantes reservados, es decir, matrices de confusión, intervalos de Wilson, pruebas de McNemar, intervalos bootstrap, t pareada, Wilcoxon y corrección de Bonferroni, se calculan con los scripts de `analisis/` a partir de `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv`.
 
-**Obtenidos de OncoTracer.** Estos valores provienen del análisis de OncoTracer y no se pueden recalcular desde este repositorio, porque el código que entrena y aplica los modelos aún no es público.
+**Obtenidos de OncoTracer.** Estos valores provienen del análisis de OncoTracer. El código de los modelos y los insumos para volver a generar las predicciones de GSE184269 están en `models/` (ver `models/README.md`).
 - `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv`: predicciones por mezcla exportadas desde OncoTracer.
-- `data/method_comparison_supp_fig3.csv`: transcrito de la Fig. Supl. 3 de OncoTracer (comparación de métodos en sangre). La columna `description` se agregó aquí.
-- `data/clinical_contrasts_EB50.csv`: diferencias, IC 95 % y p sin ajustar de la Fig. 4G/H y la Tabla Supl. 9 de OncoTracer. Los p ajustados por Bonferroni (*m* = 17) se calcularon aquí.
+- `data/method_comparison.csv`: obtenido de la comparación de métodos en sangre de OncoTracer. La columna `description` se agregó aquí.
+- `data/clinical_contrasts_EB50.csv`: diferencias, IC 95 % y p sin ajustar de los contrastes por donante del análisis clínico de OncoTracer. Los p ajustados por Bonferroni (*m* = 17) se calcularon aquí.
 
 **Resumidos de los metadatos de la cohorte.** `data/cohort_depth_summary.csv` resume por plataforma la profundidad autosómica de las 64 bibliotecas de OncoTracer registradas en sus descriptores de datos. Los datos por biblioteca no se incluyen porque corresponden a muestras de pacientes.
 

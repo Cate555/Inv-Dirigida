@@ -7,7 +7,7 @@ Entrada: ../OncoTracer_predicciones_EB50_bVAE_GSE184269.csv (576 mezclas x 17 ti
    (sobre los tipos con al menos un positivo conocido) y error medio de fraccion por mezcla,
    1/2 sum_k |f_est - f_conocida|, en puntos porcentuales. Verifica cada valor contra el informe.
 3. Aplica la correccion de Bonferroni (m = 17 fracciones) a los contrastes clinicos de EB50.
-   Los p sin ajustar vienen de la Fig. 4G/H de OncoTracer (t de Student, varianza combinada),
+   Los p sin ajustar vienen del analisis clinico de OncoTracer (t de Student, varianza combinada),
    porque las fracciones por donante no son publicas.
 4. Dibuja las figuras en espanol usadas en la presentacion (fig1-fig3).
 La comparacion pareada de EB50 y bVAE (McNemar, bootstrap, t pareada y Wilcoxon) esta en mcnemar.py.

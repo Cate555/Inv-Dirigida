@@ -1,0 +1,11 @@
+{
+  "BRM": {
+    "quota": 400,
+    "lam": 0.0,
+    "temper": 0.002,
+    "outlier": 0.02
+  },
+  "ED_chosen_epoch": 20,
+  "ED_training_mixtures": 36000,
+  "ED_seed": 20261129
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Blood cross-attention and paired original NNLS comparison",
+  "method": "blood_region_transformer",
+  "panel": "17 normal blood and marrow reference states, including fold-specific support",
+  "seeds": [
+    41,
+    73,
+    109
+  ],
+  "epochs": 32,
+  "batch": 64,
+  "lr": 0.0015,
+  "decay": 0.005,
+  "width": 32,
+  "heads": 4,
+  "training_region_limit": 768,
+  "random_hidden": 0.15,
+  "detection_loss_weight": 0.25,
+  "reconstruction_loss_weight": 0.2,
+  "aggregation": "Unweighted mean of three fixed seed predictions. All must be assessable. Use every measured region at inference.",
+  "sampling": "Per epoch use all eligible training mixtures in a seeded random order. Within each mixture draw up to 768 observed regions uniformly without replacement. Hide 15% independently for count reconstruction. Masked or unavailable counts supply no evidence.",
+  "lock": "No search over architectures, epochs, seeds or calibration rows. Three seeds and fixed epochs apply to all outer folds and final fit. Each panel is the archived outer-training atlas. All outer and external donors were excluded from reference fitting and model fitting in their respective partitions. The restricted nonoverlapping head-training groups supply 3840 training mixtures per partition. Score GSE184269 only after saving the development choice.",
+  "replacement": "Use the existing score.selection development safeguards. Require equal or better assessment coverage on outer folds pooled and GSE35069 relative to EB50. Require all blood specimens evaluable. GSE184269 is reporting only. The benchmarks have been examined previously.",
+  "molecular_pilot": "Syto lookup classifier and EM read mixture using linked CpG patterns, six biological donors, three fixed donor folds. Predictions on the same 240 seven-class mixtures per fold and 128 reads per sample. No whole-donor test examples may inform the marker, soft labels, mixture prior or calibration. Score against same-panel NNLS. A seven-class comparison cannot change the seventeen-class selection.",
+  "source_commit_Syto": "48cf959f63716d76d3075f849b39f1d1ce85c304"
+}

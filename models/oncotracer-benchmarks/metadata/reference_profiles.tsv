@@ -1,0 +1,379 @@
+profile_index	id	broad	fine	study	group	fold	role	kind
+0	Farlik_Sample_2_Bcell	B cell		GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+1	Farlik_Sample_3_Bcell	B cell		GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+2	Farlik_Y1W_Bcell	B cell		GSE87196	Farlik:Y1W	0	train	frozen_farlik
+3	Farlik_Sample_2_CD4	CD4 T cell		GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+4	Farlik_Sample_3_CD4	CD4 T cell		GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+5	Farlik_Y1W_CD4	CD4 T cell		GSE87196	Farlik:Y1W	0	train	frozen_farlik
+6	Farlik_Sample_2_CD8	CD8 T cell		GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+7	Farlik_Sample_3_CD8	CD8 T cell		GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+8	Farlik_Y1W_CD8	CD8 T cell		GSE87196	Farlik:Y1W	0	train	frozen_farlik
+9	Farlik_AR2_CLP	Progenitor	Lymphoid progenitor	GSE87196	Farlik:AR2	1	train	frozen_farlik
+10	Farlik_FTF_CLP	Progenitor	Lymphoid progenitor	GSE87196	Farlik:FTF	0	train	frozen_farlik
+11	Farlik_FUD_CLP	Progenitor	Lymphoid progenitor	GSE87196	Farlik:FUD	2	train	frozen_farlik
+12	Farlik_C8W_CMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:C8W	2	train	frozen_farlik
+13	Farlik_CK8_CMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:CK8	0	train	frozen_farlik
+14	Farlik_CM4_CMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:CM4	1	train	frozen_farlik
+15	Farlik_W5W_GMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:W5W	0	train	frozen_farlik
+16	Farlik_W6U_GMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:W6U	2	train	frozen_farlik
+17	Farlik_W7S_GMP	Progenitor	Myeloid progenitor	GSE87196	Farlik:W7S	1	train	frozen_farlik
+18	Farlik_HSCbm_D3_HSC	Progenitor	HSC/MPP	GSE87196	Farlik:HSCbm_D3	0	train	frozen_farlik
+19	Farlik_JFR_HSC	Progenitor	HSC/MPP	GSE87196	Farlik:JFR	1	train	frozen_farlik
+20	Farlik_Q7F_HSC;Farlik_Q7F_MPP	Progenitor	HSC/MPP	GSE87196	Farlik:Q7F	1	train	frozen_farlik
+21	Farlik_YMR_HSC	Progenitor	HSC/MPP	GSE87196	Farlik:YMR	0	train	frozen_farlik
+22	Farlik_DTN_MEP	Progenitor	Myeloid progenitor	GSE87196	Farlik:DTN	2	train	frozen_farlik
+23	Farlik_DVJ_MEP	Progenitor	Myeloid progenitor	GSE87196	Farlik:DVJ	2	train	frozen_farlik
+24	Farlik_FSH_MEP	Progenitor	Myeloid progenitor	GSE87196	Farlik:FSH	0	train	frozen_farlik
+25	Farlik_02I_MK	Megakaryocyte	Megakaryocyte	GSE87196	Farlik:02I	2	train	frozen_farlik
+26	Farlik_GNN_MK	Megakaryocyte	Megakaryocyte	GSE87196	Farlik:GNN	0	train	frozen_farlik
+27	Farlik_GPJ_MK	Megakaryocyte	Megakaryocyte	GSE87196	Farlik:GPJ	1	train	frozen_farlik
+28	Farlik_W90_MLP0	Progenitor	Lymphoid progenitor	GSE87196	Farlik:W90	2	train	frozen_farlik
+29	Farlik_WAM_MLP0	Progenitor	Lymphoid progenitor	GSE87196	Farlik:WAM	1	train	frozen_farlik
+30	Farlik_X3W_MLP0	Progenitor	Lymphoid progenitor	GSE87196	Farlik:X3W	0	train	frozen_farlik
+31	Farlik_8V2_MLP1	Progenitor	Lymphoid progenitor	GSE87196	Farlik:8V2	1	train	frozen_farlik
+32	Farlik_A91_MLP1	Progenitor	Lymphoid progenitor	GSE87196	Farlik:A91	2	train	frozen_farlik
+33	Farlik_ABY_MLP1	Progenitor	Lymphoid progenitor	GSE87196	Farlik:ABY	0	train	frozen_farlik
+34	Farlik_7HY_MLP2	Progenitor	Lymphoid progenitor	GSE87196	Farlik:7HY	2	train	frozen_farlik
+35	Farlik_84J_MLP2	Progenitor	Lymphoid progenitor	GSE87196	Farlik:84J	1	train	frozen_farlik
+36	Farlik_ACW_MLP3	Progenitor	Lymphoid progenitor	GSE87196	Farlik:ACW	0	train	frozen_farlik
+37	Farlik_AES_MLP3	Progenitor	Lymphoid progenitor	GSE87196	Farlik:AES	1	train	frozen_farlik
+38	Farlik_AFQ_MLP3	Progenitor	Lymphoid progenitor	GSE87196	Farlik:AFQ	2	train	frozen_farlik
+39	Farlik_JHN_MPP	Progenitor	HSC/MPP	GSE87196	Farlik:JHN	0	train	frozen_farlik
+40	Farlik_MPPbm_D2_MPP	Progenitor	HSC/MPP	GSE87196	Farlik:MPPbm_D2	1	train	frozen_farlik
+41	Farlik_Q8D_MPP	Progenitor	HSC/MPP	GSE87196	Farlik:Q8D	2	train	frozen_farlik
+42	Farlik_YTD_MPP	Progenitor	HSC/MPP	GSE87196	Farlik:YTD	0	train	frozen_farlik
+43	Farlik_Sample_2_Mono	Monocyte	Monocyte	GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+44	Farlik_Sample_3_Mono	Monocyte	Monocyte	GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+45	Farlik_Y1W_Mono	Monocyte	Monocyte	GSE87196	Farlik:Y1W	0	train	frozen_farlik
+46	Farlik_Sample_2_NK	NK cell	NK cell	GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+47	Farlik_Sample_3_NK	NK cell	NK cell	GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+48	Farlik_Y1W_NK	NK cell	NK cell	GSE87196	Farlik:Y1W	0	train	frozen_farlik
+49	Farlik_Sample_2_Neut	Granulocyte	Neutrophil	GSE87196	Farlik:Sample_2	1	train	frozen_farlik
+50	Farlik_Sample_3_Neut	Granulocyte	Neutrophil	GSE87196	Farlik:Sample_3	2	train	frozen_farlik
+51	Farlik_Y1W_Neut	Granulocyte	Neutrophil	GSE87196	Farlik:Y1W	0	train	frozen_farlik
+52	GSM5652274	Erythroid progenitor	Erythroid progenitor	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+53	GSM5652275	Erythroid progenitor	Erythroid progenitor	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+54	GSM5652276	Erythroid progenitor	Erythroid progenitor	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+55	GSM5652279	CD4 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+56	GSM5652280	CD4 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+57	GSM5652281	CD4 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+58	GSM5652282	CD8 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+59	GSM5652283	CD8 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+60	GSM5652284	CD8 T cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+61	GSM5652285	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+62	GSM5652286	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+63	GSM5652287	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+64	GSM5652288	CD8 T cell	Memory CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+65	GSM5652289	CD8 T cell	Memory CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+66	GSM5652290	CD8 T cell	Memory CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+67	GSM5652291	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+68	GSM5652292	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+69	GSM5652293	CD4 T cell	Memory CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+70	GSM5652294	CD8 T cell	Memory CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+71	GSM5652295	CD8 T cell	Memory CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+72	GSM5652296	CD4 T cell	Naive CD4 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+73	GSM5652297	CD8 T cell	Naive CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+74	GSM5652298	CD8 T cell	Naive CD8 T cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+75	GSM5652299	NK cell	NK cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+76	GSM5652300	NK cell	NK cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+77	GSM5652301	NK cell	NK cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+78	GSM5652302	Monocyte	Monocyte	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+79	GSM5652303	Monocyte	Monocyte	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+80	GSM5652304	Monocyte	Monocyte	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+81	GSM5652313	Granulocyte		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+82	GSM5652314	Granulocyte		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+83	GSM5652315	Granulocyte		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+84	GSM5652316	B cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+85	GSM5652317	B cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+86	GSM5652318	B cell		GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+87	GSM5652319	B cell	Memory B cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+88	GSM5652320	B cell	Memory B cell	GSE186458	GSE186458:unresolved_donors	1	train	loyfer_bigwig
+89	GSM5121369	CD4 T cell	Naive CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+90	GSM5121370	CD4 T cell	Naive CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+91	GSM5121371	CD4 T cell	Memory CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+92	GSM5121372	CD4 T cell	Naive CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+93	GSM5121373	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+94	GSM5121374	CD4 T cell	Memory CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+95	GSM5121375	CD4 T cell	Naive CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+96	GSM5121376	CD4 T cell	Memory CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+97	GSM5121377	CD4 T cell	Naive CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+98	GSM5121378	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+99	GSM5121379	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+100	GSM5121380	CD4 T cell	Memory CD4 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+101	GSM5121381	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+102	GSM5121382	B cell	Naive B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+103	GSM5121383	B cell	Naive B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+104	GSM5121384	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+105	GSM5121385	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+106	GSM5121386	B cell	Naive B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+107	GSM5121387	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+108	GSM5121388	B cell	Naive B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+109	GSM5121389	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+110	GSM5121390	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+111	GSM5121391	B cell	Memory B cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+112	GSM5121392	CD4 T cell	Regulatory T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+113	GSM5121393	CD4 T cell	Regulatory T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+114	GSM5121394	CD4 T cell	Regulatory T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+115	GSM5121395	CD8 T cell	Memory CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+116	GSM5121396	CD8 T cell	Memory CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+117	GSM5121397	CD8 T cell	Naive CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+118	GSM5121398	CD8 T cell	Naive CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+119	GSM5121399	CD8 T cell	Naive CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+120	GSM5121400	CD8 T cell	Memory CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+121	GSM5121401	CD8 T cell	Naive CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+122	GSM5121402	CD8 T cell	Memory CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+123	GSM5121403	CD8 T cell	Naive CD8 T cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+124	GSM5121404	Granulocyte	Eosinophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+125	GSM5121405	Granulocyte	Eosinophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+126	GSM5121406	Granulocyte	Eosinophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+127	GSM5121407	NK cell	NK cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+128	GSM5121408	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+129	GSM5121409	NK cell	NK cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+130	GSM5121410	Monocyte	Monocyte	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+131	GSM5121411	NK cell	NK cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+132	GSM5121412	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+133	GSM5121413	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+134	GSM5121414	Granulocyte	Basophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+135	GSM5121415	Granulocyte	Eosinophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+136	GSM5121416	Monocyte	Monocyte	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+137	GSM5121417	Monocyte	Monocyte	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+138	GSM5121418	Monocyte	Monocyte	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+139	GSM5121419	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+140	GSM5121420	Monocyte	Monocyte	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+141	GSM5121421	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+142	GSM5121422	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+143	GSM5121423	NK cell	NK cell	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+144	GSM5121424	Granulocyte	Neutrophil	GSE167998	GSE167998:unresolved_donors	0	train	salas_array
+145	GSM861647	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+146	GSM861648	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+147	GSM861649	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+148	GSM861650	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+149	GSM861651	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+150	GSM861652	Granulocyte		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+151	GSM861653	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+152	GSM861654	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+153	GSM861655	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+154	GSM861656	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+155	GSM861657	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+156	GSM861658	CD4 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+157	GSM861659	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+158	GSM861660	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+159	GSM861661	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+160	GSM861662	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+161	GSM861663	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+162	GSM861664	CD8 T cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+163	GSM861665	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+164	GSM861666	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+165	GSM861667	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+166	GSM861668	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+167	GSM861669	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+168	GSM861670	Monocyte	Monocyte	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+169	GSM861671	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+170	GSM861672	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+171	GSM861673	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+172	GSM861674	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+173	GSM861675	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+174	GSM861676	B cell		GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+175	GSM861677	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+176	GSM861678	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+177	GSM861679	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+178	GSM861680	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+179	GSM861681	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+180	GSM861682	NK cell	NK cell	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+181	GSM861683	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+182	GSM861684	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+183	GSM861685	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+184	GSM861686	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+185	GSM861687	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+186	GSM861688	Granulocyte	Neutrophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+187	GSM861689	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+188	GSM861690	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+189	GSM861691	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+190	GSM861692	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+191	GSM861693	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+192	GSM861694	Granulocyte	Eosinophil	GSE35069	GSE35069:unresolved_donors	-2	external_sorted_test	geo_processed_array
+193	GSM1204705	CD4 T cell	Naive CD4 T cell	GSE49667	GSE49667:M28	2	train	geo_processed_array
+194	GSM1204706	CD4 T cell	Regulatory T cell	GSE49667	GSE49667:M28	2	train	geo_processed_array
+195	GSM1204708	CD4 T cell	Naive CD4 T cell	GSE49667	GSE49667:M29	2	train	geo_processed_array
+196	GSM1204711	CD4 T cell	Naive CD4 T cell	GSE49667	GSE49667:M30	2	train	geo_processed_array
+197	GSM1204712	CD4 T cell	Regulatory T cell	GSE49667	GSE49667:M30	2	train	geo_processed_array
+198	GSM1548150;GSM1548151	Progenitor	HSC/MPP	GSE63409	GSE63409:BM2748	2	train	geo_processed_array
+199	GSM1548152	Progenitor	Lymphoid progenitor	GSE63409	GSE63409:BM2748	2	train	geo_processed_array
+200	GSM1548153;GSM1548154;GSM1548155	Progenitor	Myeloid progenitor	GSE63409	GSE63409:BM2748	2	train	geo_processed_array
+201	GSM1548156;GSM1548157	Progenitor	HSC/MPP	GSE63409	GSE63409:BM2710	2	train	geo_processed_array
+202	GSM1548158	Progenitor	Lymphoid progenitor	GSE63409	GSE63409:BM2710	2	train	geo_processed_array
+203	GSM1548159;GSM1548160;GSM1548161	Progenitor	Myeloid progenitor	GSE63409	GSE63409:BM2710	2	train	geo_processed_array
+204	GSM1548162;GSM1548163	Progenitor	HSC/MPP	GSE63409	GSE63409:BM2712	2	train	geo_processed_array
+205	GSM1548164	Progenitor	Lymphoid progenitor	GSE63409	GSE63409:BM2712	2	train	geo_processed_array
+206	GSM1548165;GSM1548166;GSM1548167	Progenitor	Myeloid progenitor	GSE63409	GSE63409:BM2712	2	train	geo_processed_array
+207	GSM1548168;GSM1548169	Progenitor	HSC/MPP	GSE63409	GSE63409:BM2753	2	train	geo_processed_array
+208	GSM1548170	Progenitor	Lymphoid progenitor	GSE63409	GSE63409:BM2753	2	train	geo_processed_array
+209	GSM1548171;GSM1548172;GSM1548173	Progenitor	Myeloid progenitor	GSE63409	GSE63409:BM2753	2	train	geo_processed_array
+210	GSM1548174;GSM1548175	Progenitor	HSC/MPP	GSE63409	GSE63409:BM2627	2	train	geo_processed_array
+211	GSM1548176	Progenitor	Lymphoid progenitor	GSE63409	GSE63409:BM2627	2	train	geo_processed_array
+212	GSM1548177;GSM1548178;GSM1548179	Progenitor	Myeloid progenitor	GSE63409	GSE63409:BM2627	2	train	geo_processed_array
+213	GSM1548180;GSM1548181;GSM1548182	AML reference population	BLAST	GSE63409	GSE63409:SU001	-2	leukemia_challenge	geo_processed_array
+214	GSM1548183;GSM1548184	AML reference population	BLAST	GSE63409	GSE63409:SU006	-2	leukemia_challenge	geo_processed_array
+215	GSM1548185	AML reference population	LSC	GSE63409	GSE63409:SU006	-2	leukemia_challenge	geo_processed_array
+216	GSM1548186;GSM1548187;GSM1548188	AML reference population	BLAST	GSE63409	GSE63409:SU008	-2	leukemia_challenge	geo_processed_array
+217	GSM1548189;GSM1548190;GSM1548191	AML reference population	LSC	GSE63409	GSE63409:SU029	-2	leukemia_challenge	geo_processed_array
+218	GSM1548192;GSM1548193;GSM1548194	AML reference population	BLAST	GSE63409	GSE63409:SU032	-2	leukemia_challenge	geo_processed_array
+219	GSM1548195;GSM1548197	AML reference population	LSC	GSE63409	GSE63409:SU035	-2	leukemia_challenge	geo_processed_array
+220	GSM1548196	AML reference population	BLAST	GSE63409	GSE63409:SU035	-2	leukemia_challenge	geo_processed_array
+221	GSM1548198;GSM1548199;GSM1548200	AML reference population	BLAST	GSE63409	GSE63409:SU036	-2	leukemia_challenge	geo_processed_array
+222	GSM1548201;GSM1548202;GSM1548203	AML reference population	LSC	GSE63409	GSE63409:SU042	-2	leukemia_challenge	geo_processed_array
+223	GSM1548204;GSM1548205	AML reference population	LSC	GSE63409	GSE63409:SU046	-2	leukemia_challenge	geo_processed_array
+224	GSM1548206	AML reference population	BLAST	GSE63409	GSE63409:SU056	-2	leukemia_challenge	geo_processed_array
+225	GSM1548207;GSM1548208	AML reference population	LSC	GSE63409	GSE63409:SU056	-2	leukemia_challenge	geo_processed_array
+226	GSM1548209;GSM1548210;GSM1548211	AML reference population	BLAST	GSE63409	GSE63409:SU014	-2	leukemia_challenge	geo_processed_array
+227	GSM1548212;GSM1548213	AML reference population	LSC	GSE63409	GSE63409:SU266	-2	leukemia_challenge	geo_processed_array
+228	GSM1548214	AML reference population	BLAST	GSE63409	GSE63409:SU266	-2	leukemia_challenge	geo_processed_array
+229	GSM1548215;GSM1548216	AML reference population	LSC	GSE63409	GSE63409:SU267	-2	leukemia_challenge	geo_processed_array
+230	GSM1548217	AML reference population	BLAST	GSE63409	GSE63409:SU267	-2	leukemia_challenge	geo_processed_array
+231	GSM1548218;GSM1548219	AML reference population	LSC	GSE63409	GSE63409:SU302	-2	leukemia_challenge	geo_processed_array
+232	GSM1548220	AML reference population	BLAST	GSE63409	GSE63409:SU302	-2	leukemia_challenge	geo_processed_array
+233	GSM1548221	AML reference population	LSC	GSE63409	GSE63409:SU306	-2	leukemia_challenge	geo_processed_array
+234	GSM1548222;GSM1548223	AML reference population	BLAST	GSE63409	GSE63409:SU306	-2	leukemia_challenge	geo_processed_array
+235	GSM2797275	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+236	GSM2797276	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+237	GSM2797277	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+238	GSM2797278	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+239	GSM2797279	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+240	GSM2797280	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+241	GSM2797281	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+242	GSM2797282	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+243	GSM2797283	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+244	GSM2797284	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+245	GSM2797285	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+246	GSM2797286	Progenitor	HSC/MPP	GSE104405	GSE104405:whole_study	2	train	adult_HSC_ERRBS
+247	GSM6265654	Monocyte	Monocyte	GSE206842	GSE206842:whole_study	0	train	sorted_monocyte_EPIC
+248	GSM6265655	Monocyte	Monocyte	GSE206842	GSE206842:whole_study	0	train	sorted_monocyte_EPIC
+249	GSM6265656	Monocyte	Monocyte	GSE206842	GSE206842:whole_study	0	train	sorted_monocyte_EPIC
+250	GSM5583029	Monocyte	Monocyte	GSE184269	GSE184269:GT001	-3	unseen_donor_check	adult_primary_sorted_EPIC
+251	GSM5583030	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT016	-3	unseen_donor_check	adult_primary_sorted_EPIC
+252	GSM5583031	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT016	-3	unseen_donor_check	adult_primary_sorted_EPIC
+253	GSM5583032	B cell	Naive B cell	GSE184269	GSE184269:GT016	-3	unseen_donor_check	adult_primary_sorted_EPIC
+254	GSM5583033	Monocyte	Monocyte	GSE184269	GSE184269:GT016	-3	unseen_donor_check	adult_primary_sorted_EPIC
+255	GSM5583034	NK cell	NK cell	GSE184269	GSE184269:GT016	-3	unseen_donor_check	adult_primary_sorted_EPIC
+256	GSM5583036	NK cell	NK cell	GSE184269	GSE184269:GT001	-3	unseen_donor_check	adult_primary_sorted_EPIC
+257	GSM5583037	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT017	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+258	GSM5583038	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT017	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+259	GSM5583039	B cell	Naive B cell	GSE184269	GSE184269:GT017	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+260	GSM5583040	Monocyte	Monocyte	GSE184269	GSE184269:GT017	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+261	GSM5583041	NK cell	NK cell	GSE184269	GSE184269:GT017	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+262	GSM5583044	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+263	GSM5583045	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+264	GSM5583046	B cell	Naive B cell	GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+265	GSM5583047	Monocyte	Monocyte	GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+266	GSM5583048	NK cell	NK cell	GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+267	GSM5583049	Granulocyte		GSE184269	GSE184269:GT020	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+268	GSM5583051	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+269	GSM5583052	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+270	GSM5583053	B cell	Naive B cell	GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+271	GSM5583054	Monocyte	Monocyte	GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+272	GSM5583055	NK cell	NK cell	GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+273	GSM5583056	Granulocyte		GSE184269	GSE184269:GT025	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+274	GSM5583058	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT002	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+275	GSM5583059	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+276	GSM5583060	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+277	GSM5583061	B cell	Naive B cell	GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+278	GSM5583062	Monocyte	Monocyte	GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+279	GSM5583063	NK cell	NK cell	GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+280	GSM5583064	Granulocyte		GSE184269	GSE184269:GT018	-3	unseen_donor_check	adult_primary_sorted_EPIC
+281	GSM5583066	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+282	GSM5583067	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+283	GSM5583068	B cell	Naive B cell	GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+284	GSM5583069	Monocyte	Monocyte	GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+285	GSM5583070	NK cell	NK cell	GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+286	GSM5583071	Granulocyte		GSE184269	GSE184269:GT022	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+287	GSM5583073	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+288	GSM5583074	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+289	GSM5583075	B cell	Naive B cell	GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+290	GSM5583076	Monocyte	Monocyte	GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+291	GSM5583077	NK cell	NK cell	GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+292	GSM5583078	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT002	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+293	GSM5583079	Granulocyte		GSE184269	GSE184269:GT024	-3	unseen_donor_check	adult_primary_sorted_EPIC
+294	GSM5583081	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT027	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+295	GSM5583082	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT027	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+296	GSM5583083	B cell	Naive B cell	GSE184269	GSE184269:GT027	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+297	GSM5583084	Monocyte	Monocyte	GSE184269	GSE184269:GT027	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+298	GSM5583085	Granulocyte		GSE184269	GSE184269:GT027	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+299	GSM5583087	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT030	-3	unseen_donor_check	adult_primary_sorted_EPIC
+300	GSM5583088	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT030	-3	unseen_donor_check	adult_primary_sorted_EPIC
+301	GSM5583089	B cell	Naive B cell	GSE184269	GSE184269:GT030	-3	unseen_donor_check	adult_primary_sorted_EPIC
+302	GSM5583090	B cell	Naive B cell	GSE184269	GSE184269:GT002	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+303	GSM5583091	Monocyte	Monocyte	GSE184269	GSE184269:GT030	-3	unseen_donor_check	adult_primary_sorted_EPIC
+304	GSM5583092	NK cell	NK cell	GSE184269	GSE184269:GT030	-3	unseen_donor_check	adult_primary_sorted_EPIC
+305	GSM5583094	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT029	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+306	GSM5583095	Monocyte	Monocyte	GSE184269	GSE184269:GT002	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+307	GSM5583096	B cell	Naive B cell	GSE184269	GSE184269:GT029	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+308	GSM5583097	Monocyte	Monocyte	GSE184269	GSE184269:GT029	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+309	GSM5583098	NK cell	NK cell	GSE184269	GSE184269:GT029	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+310	GSM5583099	Granulocyte		GSE184269	GSE184269:GT029	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+311	GSM5583101	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT032	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+312	GSM5583102	B cell	Naive B cell	GSE184269	GSE184269:GT032	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+313	GSM5583103	Monocyte	Monocyte	GSE184269	GSE184269:GT032	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+314	GSM5583104	NK cell	NK cell	GSE184269	GSE184269:GT032	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+315	GSM5583105	NK cell	NK cell	GSE184269	GSE184269:GT002	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+316	GSM5583106	Granulocyte		GSE184269	GSE184269:GT032	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+317	GSM5583108	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT035	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+318	GSM5583109	B cell	Naive B cell	GSE184269	GSE184269:GT035	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+319	GSM5583110	Monocyte	Monocyte	GSE184269	GSE184269:GT035	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+320	GSM5583111	Granulocyte		GSE184269	GSE184269:GT035	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+321	GSM5583113	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT033	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+322	GSM5583115	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT033	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+323	GSM5583116	B cell	Naive B cell	GSE184269	GSE184269:GT033	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+324	GSM5583117	Monocyte	Monocyte	GSE184269	GSE184269:GT033	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+325	GSM5583119	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT026	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+326	GSM5583120	B cell	Naive B cell	GSE184269	GSE184269:GT026	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+327	GSM5583121	Monocyte	Monocyte	GSE184269	GSE184269:GT026	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+328	GSM5583122	Granulocyte		GSE184269	GSE184269:GT026	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+329	GSM5583123	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT003	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+330	GSM5583124	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT003	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+331	GSM5583125	B cell	Naive B cell	GSE184269	GSE184269:GT003	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+332	GSM5583126	Monocyte	Monocyte	GSE184269	GSE184269:GT003	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+333	GSM5583127	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT001	-3	unseen_donor_check	adult_primary_sorted_EPIC
+334	GSM5583128	NK cell	NK cell	GSE184269	GSE184269:GT003	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+335	GSM5583130	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT004	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+336	GSM5583131	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT004	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+337	GSM5583132	B cell	Naive B cell	GSE184269	GSE184269:GT004	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+338	GSM5583133	Monocyte	Monocyte	GSE184269	GSE184269:GT004	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+339	GSM5583134	NK cell	NK cell	GSE184269	GSE184269:GT004	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+340	GSM5583136	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT005	-3	unseen_donor_check	adult_primary_sorted_EPIC
+341	GSM5583137	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT005	-3	unseen_donor_check	adult_primary_sorted_EPIC
+342	GSM5583138	B cell	Naive B cell	GSE184269	GSE184269:GT005	-3	unseen_donor_check	adult_primary_sorted_EPIC
+343	GSM5583139	Monocyte	Monocyte	GSE184269	GSE184269:GT005	-3	unseen_donor_check	adult_primary_sorted_EPIC
+344	GSM5583140	NK cell	NK cell	GSE184269	GSE184269:GT005	-3	unseen_donor_check	adult_primary_sorted_EPIC
+345	GSM5583142	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT007	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+346	GSM5583143	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT007	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+347	GSM5583144	Monocyte	Monocyte	GSE184269	GSE184269:GT007	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+348	GSM5583145	NK cell	NK cell	GSE184269	GSE184269:GT007	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+349	GSM5583147	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT001	-3	unseen_donor_check	adult_primary_sorted_EPIC
+350	GSM5583148	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT013	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+351	GSM5583149	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT013	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+352	GSM5583150	B cell	Naive B cell	GSE184269	GSE184269:GT013	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+353	GSM5583151	Monocyte	Monocyte	GSE184269	GSE184269:GT013	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+354	GSM5583152	NK cell	NK cell	GSE184269	GSE184269:GT013	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+355	GSM5583154	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT011	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+356	GSM5583155	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT011	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+357	GSM5583156	B cell	Naive B cell	GSE184269	GSE184269:GT011	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+358	GSM5583157	Monocyte	Monocyte	GSE184269	GSE184269:GT011	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+359	GSM5583158	NK cell	NK cell	GSE184269	GSE184269:GT011	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+360	GSM5583159	B cell	Naive B cell	GSE184269	GSE184269:GT001	-3	unseen_donor_check	adult_primary_sorted_EPIC
+361	GSM5583161	B cell	Naive B cell	GSE184269	GSE184269:GT014	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+362	GSM5583162	Monocyte	Monocyte	GSE184269	GSE184269:GT014	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+363	GSM5583163	NK cell	NK cell	GSE184269	GSE184269:GT014	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+364	GSM5583165	CD4 T cell	Naive CD4 T cell	GSE184269	GSE184269:GT015	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+365	GSM5583166	CD8 T cell	Naive CD8 T cell	GSE184269	GSE184269:GT015	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+366	GSM5583167	B cell	Naive B cell	GSE184269	GSE184269:GT015	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+367	GSM5583168	Monocyte	Monocyte	GSE184269	GSE184269:GT015	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+368	GSM5583169	NK cell	NK cell	GSE184269	GSE184269:GT015	-2	auxiliary_fine_reference	adult_primary_sorted_EPIC
+369	GSE311289:R50108:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R50108	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+370	GSE311289:R51312:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R51312	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+371	GSE311289:R51330:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R51330	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+372	GSE311289:R53230:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53230	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+373	GSE311289:R53231:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53231	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+374	GSE311289:R53269:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53269	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+375	GSE311289:R53645:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53645	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+376	GSE311289:R53739:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53739	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
+377	GSE311289:R53799:MemoryCD8	CD8 T cell	Memory CD8 T cell	GSE311289	GSE311289:R53799	-2	auxiliary_fine_reference	healthy_sorted_memory_CD8_donor_pool
