@@ -39,15 +39,15 @@ Referencias GEO (247 perfiles, 9 series) → 9.496 regiones marcadoras → mezcl
 | Tabla III, diferencias por bootstrap | `analisis/mcnemar.py` y `analisis/bootstrap_macroF1.py` |
 | Fig. 2, matrices de confusión | `analisis/figures_en.py` ← datos principales |
 | Tabla IV, pruebas pareadas | `analisis/mcnemar.py` → `resumen_mcnemar.txt`; fila de macro F1: `bootstrap_macroF1.py` |
-| Aplicación clínica (OE2) | `data/clinical_contrasts_EB50.csv`; Bonferroni en `analisis/metricas.py` |
+| Aplicación clínica | `data/clinical_contrasts_EB50.csv`; Bonferroni en `analisis/metricas.py` |
 
 ## Fuentes de los datos
 
 Todos los valores de este repositorio fueron generados por el proyecto OncoTracer. Se dividen en tres grupos.
 
-**Calculados en este repositorio.** Todas las estadísticas de la evaluación en donantes reservados (OE1), es decir, matrices de confusión, intervalos de Wilson, pruebas de McNemar, intervalos bootstrap, t pareada, Wilcoxon y corrección de Bonferroni, se calculan con los scripts de `analisis/` a partir de `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv`.
+**Calculados en este repositorio.** Todas las estadísticas de la evaluación en donantes reservados, es decir, matrices de confusión, intervalos de Wilson, pruebas de McNemar, intervalos bootstrap, t pareada, Wilcoxon y corrección de Bonferroni, se calculan con los scripts de `analisis/` a partir de `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv`.
 
-**Obtenidos de OncoTracer.** Estos valores provienen del análisis de OncoTracer y no se pueden recalcular desde este repositorio, porque el código que entrena y aplica los modelos aún no es público (ver `models/README.md`).
+**Obtenidos de OncoTracer.** Estos valores provienen del análisis de OncoTracer y no se pueden recalcular desde este repositorio, porque el código que entrena y aplica los modelos aún no es público.
 - `OncoTracer_predicciones_EB50_bVAE_GSE184269.csv`: predicciones por mezcla exportadas desde OncoTracer.
 - `data/method_comparison_supp_fig3.csv`: transcrito de la Fig. Supl. 3 de OncoTracer (comparación de métodos en sangre). La columna `description` se agregó aquí.
 - `data/clinical_contrasts_EB50.csv`: diferencias, IC 95 % y p sin ajustar de la Fig. 4G/H y la Tabla Supl. 9 de OncoTracer. Los p ajustados por Bonferroni (*m* = 17) se calcularon aquí.
