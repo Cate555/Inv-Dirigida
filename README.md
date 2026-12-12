@@ -63,7 +63,9 @@ python mcnemar.py            # McNemar, bootstrap, t pareada, Wilcoxon, Bonferro
 python bootstrap_macroF1.py  # bootstrap del macro F1                             -> resumen_bootstrap_macroF1.txt
 python metricas.py           # métricas, IC de Wilson, verificación, Bonferroni clínico -> resumen_estadistico.txt
 python figures_en.py         # figuras del informe                                -> ../figs/
-``
+```
+
+Para volver a generar las predicciones de EB50 y bVAE con los modelos entrenados, ver `models/README.md`. Requiere Python 3.12 y PyTorch 2.6.0, y en CPU recorre las 576 mezclas en unos 4 minutos.
 
 ## Diccionario de datos (datos principales)
 
